@@ -24,6 +24,23 @@
 
 Project archived because I'm tired of working on this after all the years.
 
+> [!NOTE]
+> **This is a community fork for Jellyfin 12.** The original project
+> ([9p4/jellyfin-plugin-sso](https://github.com/9p4/jellyfin-plugin-sso)) is
+> archived at 4.0.0.4, built for Jellyfin 10.11. This fork only retargets it to
+> Jellyfin 12 (.NET 10, `Jellyfin.Controller` 12.4.0) — no functional changes —
+> and keeps its dependencies current: Dependabot version and security updates,
+> CodeQL, and a weekly CI run that fails on known-vulnerable packages.
+>
+> Plugin repository for Jellyfin 12:
+> `https://raw.githubusercontent.com/giray/jellyfin-plugin-sso/manifest-release/manifest.json`
+>
+> No new features are planned here. For an actively developed plugin written for
+> Jellyfin 12 from scratch, see [be-nj/jellyfin-sso](https://github.com/be-nj/jellyfin-sso)
+> (a separate project, not a fork; read its README on how it was written and reviewed).
+>
+> Everything below is the original README.
+
 This plugin allows users to sign in through an SSO provider (such as Google, Microsoft, or your own provider). This enables one-click signin.
 
 https://user-images.githubusercontent.com/17993169/149681516-f93b43f5-fa5c-4c1f-a909-e5414878a864.mp4
